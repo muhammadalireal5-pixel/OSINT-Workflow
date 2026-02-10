@@ -1,0 +1,7 @@
+python-dotenv
+Pillow
+langchain-groq
+langchain-core
+langgraph
+duckduckgo-search
+playwright
